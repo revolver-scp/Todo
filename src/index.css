@@ -1,0 +1,19 @@
+body{
+    max-width: 1400px;
+} *{
+    font-family: 'JetBrains Mono', Consolas, 'Courier New', monospace;
+    font: 700;
+} @media(max-width:800px){
+    .d{
+        flex-direction: column;
+        text-align: center;
+        width: 90%;
+        *{
+            width: 89%!important;
+        }
+    }
+    .cart{
+        max-width: 95%;
+        margin: auto;
+    }
+}
